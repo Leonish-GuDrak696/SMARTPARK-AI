@@ -1,0 +1,92 @@
+[
+  {
+    "name": "organic_42",
+    "file": "data/scenarios/generated/organic_42.json",
+    "seed": 42,
+    "nodes": 85,
+    "roads": 264,
+    "parking_capacity": 36,
+    "terrain_regions": 4,
+    "gates": 6
+  },
+  {
+    "name": "organic_43",
+    "file": "data/scenarios/generated/organic_43.json",
+    "seed": 43,
+    "nodes": 85,
+    "roads": 232,
+    "parking_capacity": 36,
+    "terrain_regions": 4,
+    "gates": 9
+  },
+  {
+    "name": "organic_44",
+    "file": "data/scenarios/generated/organic_44.json",
+    "seed": 44,
+    "nodes": 85,
+    "roads": 226,
+    "parking_capacity": 36,
+    "terrain_regions": 4,
+    "gates": 6
+  },
+  {
+    "name": "radial_42",
+    "file": "data/scenarios/generated/radial_42.json",
+    "seed": 42,
+    "nodes": 19,
+    "roads": 72,
+    "parking_capacity": 36,
+    "terrain_regions": 4,
+    "gates": 6
+  },
+  {
+    "name": "radial_43",
+    "file": "data/scenarios/generated/radial_43.json",
+    "seed": 43,
+    "nodes": 19,
+    "roads": 72,
+    "parking_capacity": 36,
+    "terrain_regions": 4,
+    "gates": 6
+  },
+  {
+    "name": "radial_44",
+    "file": "data/scenarios/generated/radial_44.json",
+    "seed": 44,
+    "nodes": 19,
+    "roads": 72,
+    "parking_capacity": 36,
+    "terrain_regions": 4,
+    "gates": 6
+  },
+  {
+    "name": "grid_42",
+    "file": "data/scenarios/generated/grid_42.json",
+    "seed": 42,
+    "nodes": 25,
+    "roads": 80,
+    "parking_capacity": 36,
+    "terrain_regions": 4,
+    "gates": 16
+  },
+  {
+    "name": "grid_43",
+    "file": "data/scenarios/generated/grid_43.json",
+    "seed": 43,
+    "nodes": 24,
+    "roads": 76,
+    "parking_capacity": 36,
+    "terrain_regions": 4,
+    "gates": 16
+  },
+  {
+    "name": "grid_44",
+    "file": "data/scenarios/generated/grid_44.json",
+    "seed": 44,
+    "nodes": 35,
+    "roads": 116,
+    "parking_capacity": 36,
+    "terrain_regions": 4,
+    "gates": 20
+  }
+]

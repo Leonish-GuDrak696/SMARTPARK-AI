@@ -1,0 +1,1 @@
+"""SMARTPARK-AI automated tests."""

@@ -1,0 +1,1205 @@
+{
+  "schema_version": 2,
+  "scenario_id": "grid_42",
+  "seed": 42,
+  "source_network": "data/scenarios/sumo/grid_42.net.xml",
+  "network": {
+    "node_count": 25,
+    "road_count": 80,
+    "connection_count": 260,
+    "bounds": [
+      0.0,
+      0.0,
+      560.0,
+      680.0
+    ],
+    "strongly_connected": true
+  },
+  "territory": {
+    "bounds": [
+      0.0,
+      0.0,
+      560.0,
+      680.0
+    ],
+    "terrain_regions": [
+      {
+        "id": "terrain_01",
+        "type": "water",
+        "polygon": [
+          [
+            367.62,
+            50.26
+          ],
+          [
+            361.15,
+            63.92
+          ],
+          [
+            344.8,
+            63.33
+          ],
+          [
+            332.29,
+            56.81
+          ],
+          [
+            334.39,
+            44.56
+          ],
+          [
+            344.63,
+            36.53
+          ],
+          [
+            359.72,
+            38.12
+          ]
+        ],
+        "area": 727.13
+      },
+      {
+        "id": "terrain_02",
+        "type": "forest",
+        "polygon": [
+          [
+            235.21,
+            443.81
+          ],
+          [
+            223.13,
+            459.6
+          ],
+          [
+            203.05,
+            467.51
+          ],
+          [
+            188.84,
+            452.55
+          ],
+          [
+            187.25,
+            434.38
+          ],
+          [
+            202.57,
+            418.24
+          ],
+          [
+            225.53,
+            425.31
+          ]
+        ],
+        "area": 1585.13
+      },
+      {
+        "id": "terrain_03",
+        "type": "mountain",
+        "polygon": [
+          [
+            515.3,
+            571.02
+          ],
+          [
+            507.68,
+            584.44
+          ],
+          [
+            485.01,
+            585.15
+          ],
+          [
+            463.76,
+            578.86
+          ],
+          [
+            463.08,
+            562.98
+          ],
+          [
+            483.23,
+            552.09
+          ],
+          [
+            507.49,
+            557.75
+          ]
+        ],
+        "area": 1311.12
+      },
+      {
+        "id": "terrain_04",
+        "type": "restricted",
+        "polygon": [
+          [
+            91.5,
+            266.17
+          ],
+          [
+            89.43,
+            276.27
+          ],
+          [
+            73.65,
+            282.68
+          ],
+          [
+            53.65,
+            282.95
+          ],
+          [
+            38.3,
+            276.16
+          ],
+          [
+            34.0,
+            266.17
+          ],
+          [
+            42.01,
+            257.64
+          ],
+          [
+            55.35,
+            252.23
+          ],
+          [
+            71.63,
+            253.03
+          ],
+          [
+            89.74,
+            255.96
+          ]
+        ],
+        "area": 1405.26
+      }
+    ]
+  },
+  "parking": {
+    "lots": [
+      {
+        "id": "parking_01",
+        "center": [
+          62.45,
+          75.6
+        ],
+        "footprint": [
+          [
+            78.13,
+            64.68
+          ],
+          [
+            78.13,
+            86.53
+          ],
+          [
+            46.78,
+            86.53
+          ],
+          [
+            46.78,
+            64.68
+          ]
+        ],
+        "capacity": 8,
+        "access_node": "B1",
+        "access_distance": 103.9,
+        "access_point": [
+          78.13,
+          86.53
+        ],
+        "road_access_point": [
+          140.0,
+          170.0
+        ],
+        "driveway": [
+          [
+            140.0,
+            170.0
+          ],
+          [
+            78.13,
+            86.53
+          ]
+        ],
+        "driveway_length": 103.9,
+        "driveway_width": 7.0,
+        "entry_road_ids": [
+          "A1B1",
+          "B0B1",
+          "B2B1",
+          "C1B1"
+        ],
+        "exit_road_ids": [
+          "B1A1",
+          "B1B0",
+          "B1B2",
+          "B1C1"
+        ]
+      },
+      {
+        "id": "parking_02",
+        "center": [
+          218.8,
+          262.01
+        ],
+        "footprint": [
+          [
+            234.88,
+            251.35
+          ],
+          [
+            234.88,
+            272.66
+          ],
+          [
+            202.72,
+            272.66
+          ],
+          [
+            202.72,
+            251.35
+          ]
+        ],
+        "capacity": 12,
+        "access_node": "C2",
+        "access_distance": 81.05,
+        "access_point": [
+          234.88,
+          272.66
+        ],
+        "road_access_point": [
+          280.0,
+          340.0
+        ],
+        "driveway": [
+          [
+            280.0,
+            340.0
+          ],
+          [
+            234.88,
+            272.66
+          ]
+        ],
+        "driveway_length": 81.05,
+        "driveway_width": 7.0,
+        "entry_road_ids": [
+          "B2C2",
+          "C1C2",
+          "C3C2",
+          "D2C2"
+        ],
+        "exit_road_ids": [
+          "C2B2",
+          "C2C1",
+          "C2C3",
+          "C2D2"
+        ]
+      },
+      {
+        "id": "parking_03",
+        "center": [
+          225.25,
+          621.13
+        ],
+        "footprint": [
+          [
+            239.14,
+            609.82
+          ],
+          [
+            239.14,
+            632.44
+          ],
+          [
+            211.36,
+            632.44
+          ],
+          [
+            211.36,
+            609.82
+          ]
+        ],
+        "capacity": 16,
+        "access_node": "C3",
+        "access_distance": 107.86,
+        "access_point": [
+          239.14,
+          609.82
+        ],
+        "road_access_point": [
+          280.0,
+          510.0
+        ],
+        "driveway": [
+          [
+            280.0,
+            510.0
+          ],
+          [
+            239.14,
+            609.82
+          ]
+        ],
+        "driveway_length": 107.86,
+        "driveway_width": 7.0,
+        "entry_road_ids": [
+          "B3C3",
+          "C2C3",
+          "C4C3",
+          "D3C3"
+        ],
+        "exit_road_ids": [
+          "C3B3",
+          "C3C2",
+          "C3C4",
+          "C3D3"
+        ]
+      }
+    ],
+    "total_capacity": 36
+  },
+  "gates": [
+    {
+      "id": "gate_01",
+      "node_id": "A0",
+      "position": [
+        0.0,
+        0.0
+      ],
+      "entry_enabled": true,
+      "exit_enabled": true
+    },
+    {
+      "id": "gate_02",
+      "node_id": "A1",
+      "position": [
+        0.0,
+        170.0
+      ],
+      "entry_enabled": true,
+      "exit_enabled": true
+    },
+    {
+      "id": "gate_03",
+      "node_id": "A2",
+      "position": [
+        0.0,
+        340.0
+      ],
+      "entry_enabled": true,
+      "exit_enabled": true
+    },
+    {
+      "id": "gate_04",
+      "node_id": "A3",
+      "position": [
+        0.0,
+        510.0
+      ],
+      "entry_enabled": true,
+      "exit_enabled": true
+    },
+    {
+      "id": "gate_05",
+      "node_id": "A4",
+      "position": [
+        0.0,
+        680.0
+      ],
+      "entry_enabled": true,
+      "exit_enabled": true
+    },
+    {
+      "id": "gate_06",
+      "node_id": "B0",
+      "position": [
+        140.0,
+        0.0
+      ],
+      "entry_enabled": true,
+      "exit_enabled": true
+    },
+    {
+      "id": "gate_07",
+      "node_id": "B4",
+      "position": [
+        140.0,
+        680.0
+      ],
+      "entry_enabled": true,
+      "exit_enabled": true
+    },
+    {
+      "id": "gate_08",
+      "node_id": "C0",
+      "position": [
+        280.0,
+        0.0
+      ],
+      "entry_enabled": true,
+      "exit_enabled": true
+    },
+    {
+      "id": "gate_09",
+      "node_id": "C4",
+      "position": [
+        280.0,
+        680.0
+      ],
+      "entry_enabled": true,
+      "exit_enabled": true
+    },
+    {
+      "id": "gate_10",
+      "node_id": "D0",
+      "position": [
+        420.0,
+        0.0
+      ],
+      "entry_enabled": true,
+      "exit_enabled": true
+    },
+    {
+      "id": "gate_11",
+      "node_id": "D4",
+      "position": [
+        420.0,
+        680.0
+      ],
+      "entry_enabled": true,
+      "exit_enabled": true
+    },
+    {
+      "id": "gate_12",
+      "node_id": "E0",
+      "position": [
+        560.0,
+        0.0
+      ],
+      "entry_enabled": true,
+      "exit_enabled": true
+    },
+    {
+      "id": "gate_13",
+      "node_id": "E1",
+      "position": [
+        560.0,
+        170.0
+      ],
+      "entry_enabled": true,
+      "exit_enabled": true
+    },
+    {
+      "id": "gate_14",
+      "node_id": "E2",
+      "position": [
+        560.0,
+        340.0
+      ],
+      "entry_enabled": true,
+      "exit_enabled": true
+    },
+    {
+      "id": "gate_15",
+      "node_id": "E3",
+      "position": [
+        560.0,
+        510.0
+      ],
+      "entry_enabled": true,
+      "exit_enabled": true
+    },
+    {
+      "id": "gate_16",
+      "node_id": "E4",
+      "position": [
+        560.0,
+        680.0
+      ],
+      "entry_enabled": true,
+      "exit_enabled": true
+    }
+  ],
+  "demand_profiles": {
+    "low": {
+      "arrival_count": 20,
+      "arrival_window_ticks": 600,
+      "demand_to_capacity_ratio": 0.556,
+      "arrivals": [
+        {
+          "vehicle_id": "LOW_005",
+          "arrival_tick": 29,
+          "gate_node": "B4",
+          "dwell_ticks_after_parking": 250
+        },
+        {
+          "vehicle_id": "LOW_012",
+          "arrival_tick": 55,
+          "gate_node": "A0",
+          "dwell_ticks_after_parking": 259
+        },
+        {
+          "vehicle_id": "LOW_020",
+          "arrival_tick": 60,
+          "gate_node": "E2",
+          "dwell_ticks_after_parking": 215
+        },
+        {
+          "vehicle_id": "LOW_004",
+          "arrival_tick": 79,
+          "gate_node": "E1",
+          "dwell_ticks_after_parking": 178
+        },
+        {
+          "vehicle_id": "LOW_003",
+          "arrival_tick": 88,
+          "gate_node": "E1",
+          "dwell_ticks_after_parking": 232
+        },
+        {
+          "vehicle_id": "LOW_017",
+          "arrival_tick": 180,
+          "gate_node": "E1",
+          "dwell_ticks_after_parking": 132
+        },
+        {
+          "vehicle_id": "LOW_001",
+          "arrival_tick": 199,
+          "gate_node": "E3",
+          "dwell_ticks_after_parking": 145
+        },
+        {
+          "vehicle_id": "LOW_018",
+          "arrival_tick": 234,
+          "gate_node": "E4",
+          "dwell_ticks_after_parking": 96
+        },
+        {
+          "vehicle_id": "LOW_009",
+          "arrival_tick": 251,
+          "gate_node": "D0",
+          "dwell_ticks_after_parking": 178
+        },
+        {
+          "vehicle_id": "LOW_015",
+          "arrival_tick": 288,
+          "gate_node": "C4",
+          "dwell_ticks_after_parking": 111
+        },
+        {
+          "vehicle_id": "LOW_016",
+          "arrival_tick": 299,
+          "gate_node": "E3",
+          "dwell_ticks_after_parking": 245
+        },
+        {
+          "vehicle_id": "LOW_006",
+          "arrival_tick": 315,
+          "gate_node": "A2",
+          "dwell_ticks_after_parking": 256
+        },
+        {
+          "vehicle_id": "LOW_011",
+          "arrival_tick": 446,
+          "gate_node": "A0",
+          "dwell_ticks_after_parking": 98
+        },
+        {
+          "vehicle_id": "LOW_019",
+          "arrival_tick": 457,
+          "gate_node": "E4",
+          "dwell_ticks_after_parking": 220
+        },
+        {
+          "vehicle_id": "LOW_008",
+          "arrival_tick": 469,
+          "gate_node": "B0",
+          "dwell_ticks_after_parking": 116
+        },
+        {
+          "vehicle_id": "LOW_013",
+          "arrival_tick": 502,
+          "gate_node": "E2",
+          "dwell_ticks_after_parking": 153
+        },
+        {
+          "vehicle_id": "LOW_010",
+          "arrival_tick": 522,
+          "gate_node": "C0",
+          "dwell_ticks_after_parking": 194
+        },
+        {
+          "vehicle_id": "LOW_002",
+          "arrival_tick": 547,
+          "gate_node": "E3",
+          "dwell_ticks_after_parking": 177
+        },
+        {
+          "vehicle_id": "LOW_007",
+          "arrival_tick": 566,
+          "gate_node": "B4",
+          "dwell_ticks_after_parking": 206
+        },
+        {
+          "vehicle_id": "LOW_014",
+          "arrival_tick": 581,
+          "gate_node": "E2",
+          "dwell_ticks_after_parking": 95
+        }
+      ]
+    },
+    "normal": {
+      "arrival_count": 36,
+      "arrival_window_ticks": 600,
+      "demand_to_capacity_ratio": 1.0,
+      "arrivals": [
+        {
+          "vehicle_id": "NORMAL_005",
+          "arrival_tick": 32,
+          "gate_node": "A2",
+          "dwell_ticks_after_parking": 179
+        },
+        {
+          "vehicle_id": "NORMAL_029",
+          "arrival_tick": 35,
+          "gate_node": "D4",
+          "dwell_ticks_after_parking": 210
+        },
+        {
+          "vehicle_id": "NORMAL_004",
+          "arrival_tick": 81,
+          "gate_node": "C4",
+          "dwell_ticks_after_parking": 121
+        },
+        {
+          "vehicle_id": "NORMAL_027",
+          "arrival_tick": 94,
+          "gate_node": "A4",
+          "dwell_ticks_after_parking": 206
+        },
+        {
+          "vehicle_id": "NORMAL_009",
+          "arrival_tick": 106,
+          "gate_node": "A4",
+          "dwell_ticks_after_parking": 88
+        },
+        {
+          "vehicle_id": "NORMAL_013",
+          "arrival_tick": 114,
+          "gate_node": "B0",
+          "dwell_ticks_after_parking": 249
+        },
+        {
+          "vehicle_id": "NORMAL_035",
+          "arrival_tick": 121,
+          "gate_node": "C4",
+          "dwell_ticks_after_parking": 100
+        },
+        {
+          "vehicle_id": "NORMAL_030",
+          "arrival_tick": 141,
+          "gate_node": "A3",
+          "dwell_ticks_after_parking": 154
+        },
+        {
+          "vehicle_id": "NORMAL_031",
+          "arrival_tick": 170,
+          "gate_node": "E3",
+          "dwell_ticks_after_parking": 155
+        },
+        {
+          "vehicle_id": "NORMAL_012",
+          "arrival_tick": 171,
+          "gate_node": "E4",
+          "dwell_ticks_after_parking": 155
+        },
+        {
+          "vehicle_id": "NORMAL_023",
+          "arrival_tick": 257,
+          "gate_node": "A1",
+          "dwell_ticks_after_parking": 204
+        },
+        {
+          "vehicle_id": "NORMAL_015",
+          "arrival_tick": 265,
+          "gate_node": "C4",
+          "dwell_ticks_after_parking": 137
+        },
+        {
+          "vehicle_id": "NORMAL_010",
+          "arrival_tick": 278,
+          "gate_node": "E4",
+          "dwell_ticks_after_parking": 82
+        },
+        {
+          "vehicle_id": "NORMAL_024",
+          "arrival_tick": 289,
+          "gate_node": "D4",
+          "dwell_ticks_after_parking": 250
+        },
+        {
+          "vehicle_id": "NORMAL_033",
+          "arrival_tick": 291,
+          "gate_node": "A4",
+          "dwell_ticks_after_parking": 129
+        },
+        {
+          "vehicle_id": "NORMAL_011",
+          "arrival_tick": 311,
+          "gate_node": "A3",
+          "dwell_ticks_after_parking": 245
+        },
+        {
+          "vehicle_id": "NORMAL_003",
+          "arrival_tick": 323,
+          "gate_node": "B4",
+          "dwell_ticks_after_parking": 228
+        },
+        {
+          "vehicle_id": "NORMAL_002",
+          "arrival_tick": 335,
+          "gate_node": "E2",
+          "dwell_ticks_after_parking": 115
+        },
+        {
+          "vehicle_id": "NORMAL_026",
+          "arrival_tick": 371,
+          "gate_node": "D0",
+          "dwell_ticks_after_parking": 91
+        },
+        {
+          "vehicle_id": "NORMAL_008",
+          "arrival_tick": 391,
+          "gate_node": "C4",
+          "dwell_ticks_after_parking": 218
+        },
+        {
+          "vehicle_id": "NORMAL_028",
+          "arrival_tick": 396,
+          "gate_node": "E2",
+          "dwell_ticks_after_parking": 218
+        },
+        {
+          "vehicle_id": "NORMAL_019",
+          "arrival_tick": 410,
+          "gate_node": "B0",
+          "dwell_ticks_after_parking": 186
+        },
+        {
+          "vehicle_id": "NORMAL_036",
+          "arrival_tick": 424,
+          "gate_node": "A4",
+          "dwell_ticks_after_parking": 192
+        },
+        {
+          "vehicle_id": "NORMAL_018",
+          "arrival_tick": 432,
+          "gate_node": "A1",
+          "dwell_ticks_after_parking": 240
+        },
+        {
+          "vehicle_id": "NORMAL_007",
+          "arrival_tick": 444,
+          "gate_node": "A0",
+          "dwell_ticks_after_parking": 118
+        },
+        {
+          "vehicle_id": "NORMAL_022",
+          "arrival_tick": 448,
+          "gate_node": "A2",
+          "dwell_ticks_after_parking": 173
+        },
+        {
+          "vehicle_id": "NORMAL_032",
+          "arrival_tick": 454,
+          "gate_node": "C4",
+          "dwell_ticks_after_parking": 108
+        },
+        {
+          "vehicle_id": "NORMAL_017",
+          "arrival_tick": 464,
+          "gate_node": "E3",
+          "dwell_ticks_after_parking": 167
+        },
+        {
+          "vehicle_id": "NORMAL_020",
+          "arrival_tick": 477,
+          "gate_node": "E2",
+          "dwell_ticks_after_parking": 142
+        },
+        {
+          "vehicle_id": "NORMAL_001",
+          "arrival_tick": 517,
+          "gate_node": "A0",
+          "dwell_ticks_after_parking": 227
+        },
+        {
+          "vehicle_id": "NORMAL_021",
+          "arrival_tick": 530,
+          "gate_node": "A0",
+          "dwell_ticks_after_parking": 164
+        },
+        {
+          "vehicle_id": "NORMAL_006",
+          "arrival_tick": 535,
+          "gate_node": "A0",
+          "dwell_ticks_after_parking": 228
+        },
+        {
+          "vehicle_id": "NORMAL_025",
+          "arrival_tick": 548,
+          "gate_node": "A2",
+          "dwell_ticks_after_parking": 150
+        },
+        {
+          "vehicle_id": "NORMAL_014",
+          "arrival_tick": 551,
+          "gate_node": "E4",
+          "dwell_ticks_after_parking": 128
+        },
+        {
+          "vehicle_id": "NORMAL_034",
+          "arrival_tick": 562,
+          "gate_node": "C4",
+          "dwell_ticks_after_parking": 98
+        },
+        {
+          "vehicle_id": "NORMAL_016",
+          "arrival_tick": 588,
+          "gate_node": "E2",
+          "dwell_ticks_after_parking": 90
+        }
+      ]
+    },
+    "peak": {
+      "arrival_count": 52,
+      "arrival_window_ticks": 600,
+      "demand_to_capacity_ratio": 1.444,
+      "arrivals": [
+        {
+          "vehicle_id": "PEAK_046",
+          "arrival_tick": 8,
+          "gate_node": "A2",
+          "dwell_ticks_after_parking": 186
+        },
+        {
+          "vehicle_id": "PEAK_037",
+          "arrival_tick": 27,
+          "gate_node": "E2",
+          "dwell_ticks_after_parking": 240
+        },
+        {
+          "vehicle_id": "PEAK_022",
+          "arrival_tick": 42,
+          "gate_node": "E4",
+          "dwell_ticks_after_parking": 199
+        },
+        {
+          "vehicle_id": "PEAK_033",
+          "arrival_tick": 42,
+          "gate_node": "E1",
+          "dwell_ticks_after_parking": 256
+        },
+        {
+          "vehicle_id": "PEAK_021",
+          "arrival_tick": 45,
+          "gate_node": "B0",
+          "dwell_ticks_after_parking": 240
+        },
+        {
+          "vehicle_id": "PEAK_024",
+          "arrival_tick": 71,
+          "gate_node": "A4",
+          "dwell_ticks_after_parking": 232
+        },
+        {
+          "vehicle_id": "PEAK_036",
+          "arrival_tick": 86,
+          "gate_node": "C0",
+          "dwell_ticks_after_parking": 165
+        },
+        {
+          "vehicle_id": "PEAK_006",
+          "arrival_tick": 91,
+          "gate_node": "A1",
+          "dwell_ticks_after_parking": 178
+        },
+        {
+          "vehicle_id": "PEAK_003",
+          "arrival_tick": 92,
+          "gate_node": "A2",
+          "dwell_ticks_after_parking": 215
+        },
+        {
+          "vehicle_id": "PEAK_019",
+          "arrival_tick": 103,
+          "gate_node": "A2",
+          "dwell_ticks_after_parking": 248
+        },
+        {
+          "vehicle_id": "PEAK_051",
+          "arrival_tick": 127,
+          "gate_node": "D0",
+          "dwell_ticks_after_parking": 235
+        },
+        {
+          "vehicle_id": "PEAK_002",
+          "arrival_tick": 129,
+          "gate_node": "A4",
+          "dwell_ticks_after_parking": 121
+        },
+        {
+          "vehicle_id": "PEAK_029",
+          "arrival_tick": 132,
+          "gate_node": "B0",
+          "dwell_ticks_after_parking": 110
+        },
+        {
+          "vehicle_id": "PEAK_018",
+          "arrival_tick": 158,
+          "gate_node": "A3",
+          "dwell_ticks_after_parking": 181
+        },
+        {
+          "vehicle_id": "PEAK_048",
+          "arrival_tick": 188,
+          "gate_node": "C0",
+          "dwell_ticks_after_parking": 141
+        },
+        {
+          "vehicle_id": "PEAK_047",
+          "arrival_tick": 206,
+          "gate_node": "A2",
+          "dwell_ticks_after_parking": 163
+        },
+        {
+          "vehicle_id": "PEAK_039",
+          "arrival_tick": 237,
+          "gate_node": "E0",
+          "dwell_ticks_after_parking": 169
+        },
+        {
+          "vehicle_id": "PEAK_014",
+          "arrival_tick": 245,
+          "gate_node": "E3",
+          "dwell_ticks_after_parking": 102
+        },
+        {
+          "vehicle_id": "PEAK_044",
+          "arrival_tick": 262,
+          "gate_node": "B4",
+          "dwell_ticks_after_parking": 150
+        },
+        {
+          "vehicle_id": "PEAK_052",
+          "arrival_tick": 279,
+          "gate_node": "D4",
+          "dwell_ticks_after_parking": 193
+        },
+        {
+          "vehicle_id": "PEAK_043",
+          "arrival_tick": 314,
+          "gate_node": "B0",
+          "dwell_ticks_after_parking": 256
+        },
+        {
+          "vehicle_id": "PEAK_011",
+          "arrival_tick": 325,
+          "gate_node": "E4",
+          "dwell_ticks_after_parking": 109
+        },
+        {
+          "vehicle_id": "PEAK_041",
+          "arrival_tick": 334,
+          "gate_node": "A0",
+          "dwell_ticks_after_parking": 88
+        },
+        {
+          "vehicle_id": "PEAK_012",
+          "arrival_tick": 346,
+          "gate_node": "A1",
+          "dwell_ticks_after_parking": 165
+        },
+        {
+          "vehicle_id": "PEAK_026",
+          "arrival_tick": 355,
+          "gate_node": "A2",
+          "dwell_ticks_after_parking": 244
+        },
+        {
+          "vehicle_id": "PEAK_017",
+          "arrival_tick": 360,
+          "gate_node": "E1",
+          "dwell_ticks_after_parking": 120
+        },
+        {
+          "vehicle_id": "PEAK_032",
+          "arrival_tick": 373,
+          "gate_node": "E2",
+          "dwell_ticks_after_parking": 120
+        },
+        {
+          "vehicle_id": "PEAK_025",
+          "arrival_tick": 376,
+          "gate_node": "E2",
+          "dwell_ticks_after_parking": 231
+        },
+        {
+          "vehicle_id": "PEAK_007",
+          "arrival_tick": 388,
+          "gate_node": "A1",
+          "dwell_ticks_after_parking": 243
+        },
+        {
+          "vehicle_id": "PEAK_001",
+          "arrival_tick": 390,
+          "gate_node": "A1",
+          "dwell_ticks_after_parking": 143
+        },
+        {
+          "vehicle_id": "PEAK_005",
+          "arrival_tick": 392,
+          "gate_node": "E3",
+          "dwell_ticks_after_parking": 139
+        },
+        {
+          "vehicle_id": "PEAK_013",
+          "arrival_tick": 403,
+          "gate_node": "A4",
+          "dwell_ticks_after_parking": 147
+        },
+        {
+          "vehicle_id": "PEAK_020",
+          "arrival_tick": 408,
+          "gate_node": "B0",
+          "dwell_ticks_after_parking": 231
+        },
+        {
+          "vehicle_id": "PEAK_040",
+          "arrival_tick": 431,
+          "gate_node": "E0",
+          "dwell_ticks_after_parking": 117
+        },
+        {
+          "vehicle_id": "PEAK_023",
+          "arrival_tick": 443,
+          "gate_node": "C4",
+          "dwell_ticks_after_parking": 136
+        },
+        {
+          "vehicle_id": "PEAK_031",
+          "arrival_tick": 450,
+          "gate_node": "C0",
+          "dwell_ticks_after_parking": 116
+        },
+        {
+          "vehicle_id": "PEAK_045",
+          "arrival_tick": 453,
+          "gate_node": "A4",
+          "dwell_ticks_after_parking": 248
+        },
+        {
+          "vehicle_id": "PEAK_027",
+          "arrival_tick": 460,
+          "gate_node": "E1",
+          "dwell_ticks_after_parking": 191
+        },
+        {
+          "vehicle_id": "PEAK_015",
+          "arrival_tick": 463,
+          "gate_node": "A0",
+          "dwell_ticks_after_parking": 169
+        },
+        {
+          "vehicle_id": "PEAK_030",
+          "arrival_tick": 486,
+          "gate_node": "A0",
+          "dwell_ticks_after_parking": 80
+        },
+        {
+          "vehicle_id": "PEAK_010",
+          "arrival_tick": 495,
+          "gate_node": "D4",
+          "dwell_ticks_after_parking": 246
+        },
+        {
+          "vehicle_id": "PEAK_028",
+          "arrival_tick": 500,
+          "gate_node": "E3",
+          "dwell_ticks_after_parking": 92
+        },
+        {
+          "vehicle_id": "PEAK_008",
+          "arrival_tick": 515,
+          "gate_node": "D0",
+          "dwell_ticks_after_parking": 235
+        },
+        {
+          "vehicle_id": "PEAK_004",
+          "arrival_tick": 527,
+          "gate_node": "E0",
+          "dwell_ticks_after_parking": 150
+        },
+        {
+          "vehicle_id": "PEAK_050",
+          "arrival_tick": 542,
+          "gate_node": "A1",
+          "dwell_ticks_after_parking": 255
+        },
+        {
+          "vehicle_id": "PEAK_009",
+          "arrival_tick": 554,
+          "gate_node": "A4",
+          "dwell_ticks_after_parking": 109
+        },
+        {
+          "vehicle_id": "PEAK_042",
+          "arrival_tick": 560,
+          "gate_node": "E4",
+          "dwell_ticks_after_parking": 138
+        },
+        {
+          "vehicle_id": "PEAK_049",
+          "arrival_tick": 565,
+          "gate_node": "A0",
+          "dwell_ticks_after_parking": 162
+        },
+        {
+          "vehicle_id": "PEAK_034",
+          "arrival_tick": 566,
+          "gate_node": "E0",
+          "dwell_ticks_after_parking": 171
+        },
+        {
+          "vehicle_id": "PEAK_035",
+          "arrival_tick": 571,
+          "gate_node": "E4",
+          "dwell_ticks_after_parking": 226
+        },
+        {
+          "vehicle_id": "PEAK_016",
+          "arrival_tick": 573,
+          "gate_node": "A3",
+          "dwell_ticks_after_parking": 259
+        },
+        {
+          "vehicle_id": "PEAK_038",
+          "arrival_tick": 582,
+          "gate_node": "A1",
+          "dwell_ticks_after_parking": 253
+        }
+      ]
+    }
+  },
+  "generation": {
+    "terrain_regions_requested": 4,
+    "parking_lots_requested": 3,
+    "road_clearance_m": 17,
+    "max_driveway_length_m": 180.0,
+    "driveway_width_m": 7.0
+  }
+}

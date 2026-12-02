@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local backups and temporary files
+backups/
+local_submission_backups/
+*.bak
+*.backup*
+*.before_*
+*.tmp
+*.log
+
+# Runtime cache
+cache/
+
+# Training checkpoints: retain only the final showcase checkpoint
+models/checkpoints/*
+!models/checkpoints/sumo_pilot_100/
+models/checkpoints/sumo_pilot_100/*
+!models/checkpoints/sumo_pilot_100/smartpark_sumo_ppo.pt
+!models/checkpoints/sumo_pilot_100/training_history.json
+
+# Experiment outputs
+experiments/results/
+
+# Generated duplicate archive
+results/graphs.zip
+
+# Historical source-generation scripts (preserved locally)
+/install_network_movement_runtime.sh
+/install_network_parking_env.sh
+
+# Empty, unused implementation placeholders
+/agents/base_agent.py
+/orchestration/experiment_manager.py
+/orchestration/performance_analyzer.py
+/orchestration/recommendations.py
+/rewards/adaptive_rewards.py
+/rewards/fixed_rewards.py
+/rewards/reward_engine.py
+/tests/test_rewards.py
+/visualization/charts.py
+/visualization/dashboard.py

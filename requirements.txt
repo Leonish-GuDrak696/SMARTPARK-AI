@@ -1,0 +1,12 @@
+# Reinforcement learning
+torch==2.14.1
+numpy>=2.0
+
+# Simulation and geometry
+pygame-ce>=2.5,<3
+networkx>=3.4
+shapely>=2.0,<3
+
+# Training and evaluation visualization
+matplotlib>=3.9
+pandas>=2.2

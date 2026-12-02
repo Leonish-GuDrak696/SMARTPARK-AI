@@ -1,0 +1,146 @@
+[
+  {
+    "name": "organic_42",
+    "family": "organic",
+    "seed": 42,
+    "file": "data/scenarios/sumo/organic_42.net.xml",
+    "nodes": 85,
+    "edges": 264,
+    "components": 1,
+    "largest_component": 85,
+    "bounds": {
+      "min_x": 0.0,
+      "max_x": 1851.65,
+      "min_y": 0.0,
+      "max_y": 1674.91
+    }
+  },
+  {
+    "name": "organic_43",
+    "family": "organic",
+    "seed": 43,
+    "file": "data/scenarios/sumo/organic_43.net.xml",
+    "nodes": 85,
+    "edges": 232,
+    "components": 1,
+    "largest_component": 85,
+    "bounds": {
+      "min_x": 0.0,
+      "max_x": 1873.76,
+      "min_y": 0.0,
+      "max_y": 1933.5
+    }
+  },
+  {
+    "name": "organic_44",
+    "family": "organic",
+    "seed": 44,
+    "file": "data/scenarios/sumo/organic_44.net.xml",
+    "nodes": 85,
+    "edges": 226,
+    "components": 1,
+    "largest_component": 85,
+    "bounds": {
+      "min_x": 0.0,
+      "max_x": 2089.89,
+      "min_y": 0.0,
+      "max_y": 1858.79
+    }
+  },
+  {
+    "name": "radial_42",
+    "family": "radial",
+    "seed": 42,
+    "file": "data/scenarios/sumo/radial_42.net.xml",
+    "nodes": 19,
+    "edges": 72,
+    "components": 1,
+    "largest_component": 19,
+    "bounds": {
+      "min_x": 0.0,
+      "max_x": 720.0,
+      "min_y": 0.0,
+      "max_y": 623.54
+    }
+  },
+  {
+    "name": "radial_43",
+    "family": "radial",
+    "seed": 43,
+    "file": "data/scenarios/sumo/radial_43.net.xml",
+    "nodes": 19,
+    "edges": 72,
+    "components": 1,
+    "largest_component": 19,
+    "bounds": {
+      "min_x": 0.0,
+      "max_x": 720.0,
+      "min_y": 0.0,
+      "max_y": 623.54
+    }
+  },
+  {
+    "name": "radial_44",
+    "family": "radial",
+    "seed": 44,
+    "file": "data/scenarios/sumo/radial_44.net.xml",
+    "nodes": 19,
+    "edges": 72,
+    "components": 1,
+    "largest_component": 19,
+    "bounds": {
+      "min_x": 0.0,
+      "max_x": 720.0,
+      "min_y": 0.0,
+      "max_y": 623.54
+    }
+  },
+  {
+    "name": "grid_42",
+    "family": "grid",
+    "seed": 42,
+    "file": "data/scenarios/sumo/grid_42.net.xml",
+    "nodes": 25,
+    "edges": 80,
+    "components": 1,
+    "largest_component": 25,
+    "bounds": {
+      "min_x": 0.0,
+      "max_x": 560.0,
+      "min_y": 0.0,
+      "max_y": 680.0
+    }
+  },
+  {
+    "name": "grid_43",
+    "family": "grid",
+    "seed": 43,
+    "file": "data/scenarios/sumo/grid_43.net.xml",
+    "nodes": 24,
+    "edges": 76,
+    "components": 1,
+    "largest_component": 24,
+    "bounds": {
+      "min_x": 0.0,
+      "max_x": 700.0,
+      "min_y": 0.0,
+      "max_y": 510.0
+    }
+  },
+  {
+    "name": "grid_44",
+    "family": "grid",
+    "seed": 44,
+    "file": "data/scenarios/sumo/grid_44.net.xml",
+    "nodes": 35,
+    "edges": 116,
+    "components": 1,
+    "largest_component": 35,
+    "bounds": {
+      "min_x": 0.0,
+      "max_x": 840.0,
+      "min_y": 0.0,
+      "max_y": 680.0
+    }
+  }
+]
